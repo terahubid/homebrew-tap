@@ -5,21 +5,21 @@
 class Terahub < Formula
   desc "terahub Labs: agreed numbers (Sepakat), collected data (Himpun) and more, in one lightweight binary"
   homepage "https://terahub.id"
-  version "0.13.0"
+  version "0.14.0"
   license "Proprietary freeware"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/terahubid/releases/releases/download/v0.13.0/terahub_0.13.0_darwin_amd64.tar.gz"
-      sha256 "ef5696d9199c24a5b389f749823b8304030af7b3eb1428fc7fa31860290167de"
+      url "https://github.com/terahubid/releases/releases/download/v0.14.0/terahub_0.14.0_darwin_amd64.tar.gz"
+      sha256 "8a66fefcfc9cca2969cb08e9c7f7b6806df08872a94f66d93867b5446972e2a8"
 
       define_method(:install) do
         bin.install "terahub"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/terahubid/releases/releases/download/v0.13.0/terahub_0.13.0_darwin_arm64.tar.gz"
-      sha256 "b8757a2fbffd1d505796213073c9a8daef6c5d9468e53574d46caa603f93061b"
+      url "https://github.com/terahubid/releases/releases/download/v0.14.0/terahub_0.14.0_darwin_arm64.tar.gz"
+      sha256 "72daf164e23a369b193dc99b6d83d4b5e6b58bf196ca0f3973cf5349d7c22f53"
 
       define_method(:install) do
         bin.install "terahub"
@@ -29,15 +29,15 @@ class Terahub < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/terahubid/releases/releases/download/v0.13.0/terahub_0.13.0_linux_amd64.tar.gz"
-      sha256 "a14f62e6b15b63e6f0e1a0950793db62a806cdd339f10012921ec1cefd4d75e6"
+      url "https://github.com/terahubid/releases/releases/download/v0.14.0/terahub_0.14.0_linux_amd64.tar.gz"
+      sha256 "d641579683e3f8994cd93534a3029d3b2da2e98ca90e0e9a851bc99b3f60d842"
       define_method(:install) do
         bin.install "terahub"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/terahubid/releases/releases/download/v0.13.0/terahub_0.13.0_linux_arm64.tar.gz"
-      sha256 "6331d453b6aca1e42a32c9b5c7b15a1360194d8051e6d7e49505b0c91f207d35"
+      url "https://github.com/terahubid/releases/releases/download/v0.14.0/terahub_0.14.0_linux_arm64.tar.gz"
+      sha256 "8f3dcda975822d64e3610e9ad8c12c6886adee590ad9d2364ed1a70514d4a2fb"
       define_method(:install) do
         bin.install "terahub"
       end
